@@ -14,3 +14,6 @@ This repository contains the scripts and data tables that reproduce the amplicon
 | `02_amplicon_statistics/` | Diversity, community composition, differential abundance and RDA of the amplicon data |
 | `03_metagenomics/` | Metagenome processing, functional annotation and functional analyses |
 
+**Data availability**
+
+The raw amplicon data are available in the NCBI SRA under BioProject 16S rRNA: PRJNA1169779; 18S rRNA: PRJNA1197223, and raw metagenomes are available in the NCBI SRA under BioProject PRJNA1210579. 
