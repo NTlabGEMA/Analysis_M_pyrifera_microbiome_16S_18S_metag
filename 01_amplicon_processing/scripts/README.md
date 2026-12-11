@@ -21,7 +21,8 @@ the order in which they were run.
 | `truncLen` | 270, 210 | 250, 210 |
 | `truncQ`, `maxN`, `maxEE` | 2, 0, c(2, 2) | 2, 0, c(2, 2) |
 | ASVs removed if | assigned to chloroplast (Order) or mitochondria (Family) | assigned to metazoans, plants and seaweeds |
-| Minimum total sequences per ASV | 10 | 5 |
+| Minimum total sequences per ASV | 10 |
+| Minimum total sequences per sample | 400 | not applied
 | Minimum ASVs per sample | not applied | 5 |
 
 ## Outputs
