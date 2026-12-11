@@ -18,7 +18,7 @@ This repository contains the scripts and data tables that reproduce the amplicon
 
 The raw amplicon data are available in the NCBI SRA under BioProject 16S rRNA: PRJNA1169779; 18S rRNA: PRJNA1197223, and raw metagenomes are available in the NCBI SRA under BioProject PRJNA1210579. 
 
-** Citation **
+**Citation**
 
 If you use these scripts or data, please cite the article above. For questions, contact the corresponding author,
 Nicole Trefault (nicole.trefault@umayor.cl), Centro GEMA, Universidad Mayor, Chile.
