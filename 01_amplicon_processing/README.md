@@ -7,8 +7,3 @@ This folder contains the R scripts that reproduce the amplicon analyzes (/script
 
 ## Data availability
 The amplicon data (16S rRNA: PRJNA1169779; 18S rRNA: PRJNA1197223).
-
-## Citation
-
-If you use these scripts or data, please cite the article above. For questions, contact the corresponding author,
-Nicole Trefault (nicole.trefault@umayor.cl), Centro GEMA, Universidad Mayor, Chile.
